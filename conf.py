@@ -147,7 +147,6 @@ NAVIGATION_LINKS = {
         ("/pages/blosc-in-depth/", "Blosc In Depth"),
         # ("/pages/synthetic-benchmarks/", "Benchmarks"),
         ("/c-blosc2/c-blosc2.html", "C-Blosc2"),
-        # ("/python-blosc/python-blosc.html", "Python-Blosc"),
         # ("/python-blosc2-2.x/python-blosc2.html", "Python-Blosc2-2.x"),
         ("/python-blosc2/", "Python-Blosc2"),
         # ("/pages/btune/", "Btune"),
@@ -646,6 +645,12 @@ USE_BASE_TAG = False
 # If you don't need any of these, just set to []
 REDIRECTIONS = [
     # ("/pages/btune", "https://ironarray.io/btune"),
+    ("python-blosc/index.html", "/python-blosc2/"),
+    ("python-blosc/python-blosc.html", "/python-blosc2/"),
+    ("python-blosc/intro.html", "/python-blosc2/getting_started/overview.html"),
+    ("python-blosc/install.html", "/python-blosc2/getting_started/installation.html"),
+    ("python-blosc/reference.html", "/python-blosc2/reference/"),
+    ("python-blosc/tutorial.html", "/python-blosc2/tutorials/"),
 ]
 
 # Presets of commands to execute to deploy. Can be anything, for

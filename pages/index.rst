@@ -34,8 +34,8 @@ decompress your data, *fast*.
    <ul>
    <li><a class="btn btn-danger btn-lg" href="https://github.com/Blosc/c-blosc/releases">
        <i class="glyphicon glyphicon-download-alt"></i> Get c-blosc</a></li>
-   <li><a class="btn btn-danger btn-lg" href="https://github.com/Blosc/python-blosc/releases">
-       <i class="glyphicon glyphicon-download-alt"></i> Get python-blosc</a></li>
+   <li><a class="btn btn-danger btn-lg" href="https://github.com/Blosc/python-blosc2/releases">
+       <i class="glyphicon glyphicon-download-alt"></i> Get python-blosc2</a></li>
    <li><a class="btn btn-danger btn-lg" href="https://github.com/Blosc/bloscpack/releases">
        <i class="glyphicon glyphicon-download-alt"></i> Get bloscpack</a></li>
    <li><a class="btn btn-danger btn-lg" href="https://github.com/Blosc/bcolz/releases">

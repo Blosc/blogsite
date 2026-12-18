@@ -47,20 +47,6 @@ jobs:
       run: sphinx-build c-blosc2/doc _site/c-blosc2
       shell: bash -l {0}
 
-    # blosc.org/python-blosc
-    - name: Check out Python-Blosc
-      run: git clone --depth 1 --recurse-submodules https://github.com/Blosc/python-blosc.git
-    - name: Build Python-Blosc
-      run: cd python-blosc && python setup.py build
-      shell: bash -l {0}
-    - name: Install Python-Blosc
-      run: pip install -e $(pwd)/python-blosc/
-      shell: bash -l {0}
-    - name: Build Python-Blosc docs
-      # TODO: Fix warnings in the build and restore `-W` parameter
-      run: cd python-blosc && sphinx-build doc ../_site/python-blosc
-      shell: bash -l {0}
-
     # blosc.org/python-blosc2
     - name: Check out Python-Blosc2
       run: git clone --depth 1 --recurse-submodules https://github.com/Blosc/python-blosc2.git
